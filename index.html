@@ -6,6 +6,67 @@
 <title>建築施工図・設計図・設備施工図・BIMのご案内｜大連CADチーム</title>
 <meta name="description" content="大連CADチームは中国・大連を拠点とする専門CADチームです。RC造建築物の施工図を主力とし、建築設計図の詳細図、設備施工図、BIMモデリングなど幅広い業務に対応しています。総勢14名体制で社内ダブルチェックを経て納品いたします。">
 <meta name="robots" content="index,follow">
+<link rel="canonical" href="https://dalian-sekouzu.github.io/">
+<link rel="preload" as="image" href="assets/hero-architecture.webp">
+<meta property="og:site_name" content="大連CADチーム">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dalian-sekouzu.github.io/">
+<meta property="og:title" content="建築施工図・設計図・設備施工図・BIMのご案内｜大連CADチーム">
+<meta property="og:description" content="中国・大連の専門CADチーム。RC造施工図を主力に、設計図・設備施工図・積算・BIMモデリングまで一貫対応。総勢14名体制、社内ダブルチェックで納品します。">
+<meta property="og:image" content="https://dalian-sekouzu.github.io/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="建築施工図・設計図・設備施工図・BIMのご案内｜大連CADチーム">
+<meta name="twitter:description" content="RC造施工図・設計図・設備施工図・BIMモデリングは大連CADチームへ。日本語メール対応、初回テスト作図無料。">
+<meta name="twitter:image" content="https://dalian-sekouzu.github.io/cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://dalian-sekouzu.github.io/#organization",
+      "name": "大連CADチーム",
+      "alternateName": "DALIAN CAD TEAM",
+      "url": "https://dalian-sekouzu.github.io/",
+      "description": "中国・大連を拠点とする専門CADチーム。RC造施工図、建築設計図、設備施工図、積算、BIMモデリングに対応。",
+      "email": "wangqihua5212@outlook.com",
+      "areaServed": "Japan",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "email": "wangqihua5212@outlook.com",
+        "availableLanguage": "Japanese"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dalian-sekouzu.github.io/#website",
+      "url": "https://dalian-sekouzu.github.io/",
+      "name": "大連CADチーム",
+      "inLanguage": "ja",
+      "publisher": { "@id": "https://dalian-sekouzu.github.io/#organization" }
+    },
+    {
+      "@type": "Service",
+      "serviceType": "建築CAD作図業務",
+      "provider": { "@id": "https://dalian-sekouzu.github.io/#organization" },
+      "areaServed": "Japan",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "対応業務",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "建築施工図作成" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "建築設計図作成" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "設備施工図作成・積算" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "BIM（Revit）モデリング" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "図面修正・CADトレース" } }
+        ]
+      }
+    }
+  ]
+}
+</script>
 <style>
 :root{
   --navy:#123A63;
@@ -44,7 +105,7 @@ nav a:hover{color:var(--accent)}
 
 /* hero */
 .hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;background:var(--deep)}
-.hero-media{position:absolute;inset:0;background:url("assets/hero-architecture.png") center/cover no-repeat}
+.hero-media{position:absolute;inset:0;background:url("assets/hero-architecture.webp") center/cover no-repeat}
 .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,32,58,.96) 0%,rgba(9,32,58,.84) 42%,rgba(9,32,58,.20) 100%)}
 .hero-lines{position:absolute;inset:0;opacity:.18;background-image:linear-gradient(rgba(127,212,232,.45) 1px,transparent 1px),linear-gradient(90deg,rgba(127,212,232,.35) 1px,transparent 1px);background-size:76px 76px;animation:drift 24s linear infinite}
 @keyframes drift{from{background-position:0 0,0 0}to{background-position:76px 76px,76px 76px}}
@@ -171,6 +232,20 @@ section{padding:96px 0}
 .contact-btn.alt{background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff;margin-left:10px}
 .contact-btn.alt:hover{background:rgba(255,255,255,.12)}
 
+/* faq + related links */
+.faq-list{max-width:900px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-bottom:0}
+.faq-item:last-child{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;text-align:left;background:#fff;border:0;padding:20px 24px;font-size:15px;font-weight:700;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-q::after{content:"＋";color:var(--accent);font-size:20px;flex:none}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 24px 20px;color:var(--muted);font-size:14px;line-height:1.9}
+.faq-item.open .faq-a{display:block}
+.related{max-width:900px;margin:26px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.related a{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);color:#fff;padding:16px 20px;font-size:14px;transition:.2s}
+.related a:hover{background:rgba(255,255,255,.14)}
+.related a span{display:block;color:#A9C8DE;font-size:11px;letter-spacing:.1em;margin-bottom:4px}
+
 footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-size:12px}
 
 @media(max-width:980px){
@@ -182,6 +257,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   .flow{grid-template-columns:repeat(3,1fr);row-gap:26px}
   .flow::before{display:none}
   .ex-grid{grid-template-columns:repeat(3,1fr)}
+  .related{grid-template-columns:1fr}
 }
 @media(max-width:640px){
   .header-inner{padding:12px 16px;flex-direction:column;gap:8px}
@@ -272,7 +348,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
           <p>日本語でのメールによるご連絡・確認に完全対応。日本向けの遠隔業務委託における豊富な実績がございます。</p>
         </div>
         <div class="about-visual">
-          <img src="assets/team-site.png" alt="日本のRC造建築現場で図面を確認する様子">
+          <img src="assets/team-site.webp" alt="日本のRC造建築現場で図面を確認する様子">
           <div class="about-note">
             <h4>総勢14名体制</h4>
             <ul>
@@ -329,7 +405,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
           <p class="caution">※基本設計・実施設計および電気設備専門業務は現在お受けしておりません。</p>
         </article>
         <article class="card">
-          <img src="assets/bim-screen.png" alt="RevitによるBIM 3次元モデル" style="width:100%;height:118px;object-fit:cover;margin-bottom:14px">
+          <img src="assets/bim-screen.webp" alt="RevitによるBIM 3次元モデル" style="width:100%;height:118px;object-fit:cover;margin-bottom:14px">
           <div class="no">04 / BIM</div>
           <h3>BIM（3次元モデル作成）</h3>
           <p>クライアント提供の意匠図および構造施工図を基に、Revitを使用して高精度な3次元モデルを作成します。</p>
@@ -467,23 +543,23 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
       </div>
       <div class="ex-grid">
         <article class="ex">
-          <img src="images/sample-foundation.png" alt="基礎伏図のサンプル" loading="lazy">
+          <img src="images/sample-foundation.webp" alt="基礎伏図のサンプル" loading="lazy">
           <div class="tag">躯体施工図</div><h3>基礎伏図</h3><p>基礎・柱位置、通り芯、寸法などを整理した図面</p>
         </article>
         <article class="ex">
-          <img src="images/sample-floor-plan.png" alt="床伏図のサンプル" loading="lazy">
+          <img src="images/sample-floor-plan.webp" alt="床伏図のサンプル" loading="lazy">
           <div class="tag">躯体施工図</div><h3>床伏図</h3><p>床・梁などの配置や寸法を示す図面</p>
         </article>
         <article class="ex">
-          <img src="images/sample-ceiling-view.png" alt="見上図のサンプル" loading="lazy">
+          <img src="images/sample-ceiling-view.webp" alt="見上図のサンプル" loading="lazy">
           <div class="tag">躯体施工図</div><h3>見上図</h3><p>躯体形状や梁・スラブなどを確認する図面</p>
         </article>
         <article class="ex">
-          <img src="images/sample-toilet-detail.png" alt="平面詳細図のサンプル" loading="lazy">
+          <img src="images/sample-toilet-detail.webp" alt="平面詳細図のサンプル" loading="lazy">
           <div class="tag">意匠施工図</div><h3>平面詳細図</h3><p>室内の納まりや仕上げ、寸法などを示す図面</p>
         </article>
         <article class="ex">
-          <img src="images/sample-stair-structure.png" alt="階段躯体図のサンプル" loading="lazy">
+          <img src="images/sample-stair-structure.webp" alt="階段躯体図のサンプル" loading="lazy">
           <div class="tag">躯体施工図</div><h3>階段躯体図</h3><p>階段の躯体形状や寸法を示す図面</p>
         </article>
       </div>
@@ -519,11 +595,67 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
     </div>
   </section>
 
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div class="sec-label">08 / FAQ</div>
+        <h2>よくあるご質問</h2>
+        <p>施工図の外注、料金、対応範囲についてよくいただくご質問をまとめました。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">RC造施工図の外注に対応していますか？</button>
+          <div class="faq-a">はい、対応しています。基礎伏図・床伏図・屋根伏図・見上図・階段躯体図などの躯体施工図に加え、平面詳細図・展開図・天井伏図などの意匠仕上施工図も作成いたします。ホテル・空港・工場・集合住宅などの案件実績がございます。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">施工図作成の料金の目安を教えてください。</button>
+          <div class="faq-a">建築施工図は月間1～50枚が11,000円／枚、51枚以上が10,500円／枚です（A1・A2・A3共通）。CADトレースは7,000円／枚～、竣工図作成・図面修正は1,500円／時間～です。図面の内容や作業量により個別にお見積りいたします。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">PDFや画像からのCADトレースも依頼できますか？</button>
+          <div class="faq-a">はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は7,000円／枚～（50枚以上は6,500円／枚）です。特殊図面・大型図面・複雑な図面については別途お見積りいたします。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">設備施工図や積算（数量拾い）にも対応していますか？</button>
+          <div class="faq-a">はい、機械設備（空調・換気・衛生配管）の施工図作成・竣工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍し、機器・配管の数量拾い出しとExcel集計表作成も行います。なお、電気設備の専門業務は現在お受けしておりません。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">BIM（Revit）のモデリングは可能ですか？</button>
+          <div class="faq-a">はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。意匠図・構造施工図を基に高精度なモデルを作成します。BIM専任1名が担当し、料金は2,800円／時間～です。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">日本語でのやり取りはできますか？</button>
+          <div class="faq-a">はい、日本語でのメールによるご連絡・確認に完全対応しています。時差のないメールベースでやり取りを行い、電話・オンライン会議は行っておりません。平日は wangqihua5212@outlook.com、月～日24時間は dl_jitian@vip.163.com までご連絡ください。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">初回のテスト作図はできますか？</button>
+          <div class="faq-a">はい、実力をご確認いただくため、初回のテスト作図を無料で承ります。図面の種類・範囲をご連絡ください。お支払いはSWIFTによる海外銀行送金（日本円）に対応可能です。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type":"Question","name":"RC造施工図の外注に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対応しています。基礎伏図・床伏図・屋根伏図・見上図・階段躯体図などの躯体施工図に加え、平面詳細図・展開図・天井伏図などの意匠仕上施工図も作成いたします。"}},
+      {"@type":"Question","name":"施工図作成の料金の目安を教えてください。","acceptedAnswer":{"@type":"Answer","text":"建築施工図は月間1～50枚が11,000円／枚、51枚以上が10,500円／枚です（A1・A2・A3共通）。CADトレースは7,000円／枚～、竣工図作成・図面修正は1,500円／時間～です。"}},
+      {"@type":"Question","name":"PDFや画像からのCADトレースも依頼できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は7,000円／枚～（50枚以上は6,500円／枚）です。"}},
+      {"@type":"Question","name":"設備施工図や積算（数量拾い）にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、機械設備（空調・換気・衛生配管）の施工図作成・竣工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍し、数量拾い出しとExcel集計表作成も行います。"}},
+      {"@type":"Question","name":"BIM（Revit）のモデリングは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。料金は2,800円／時間～です。"}},
+      {"@type":"Question","name":"日本語でのやり取りはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、日本語でのメールによるご連絡・確認に完全対応しています。時差のないメールベースでやり取りを行います。"}},
+      {"@type":"Question","name":"初回のテスト作図はできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、実力をご確認いただくため、初回のテスト作図を無料で承ります。お支払いはSWIFTによる海外銀行送金（日本円）に対応可能です。"}}
+    ]
+  }
+  </script>
+
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="container reveal">
       <div class="sec-head">
-        <div class="sec-label">08 / CONTACT</div>
+        <div class="sec-label">09 / CONTACT</div>
         <h2>お問い合わせ</h2>
         <p>建築施工図・設計図・設備施工図・BIMモデリングに関するご相談をお待ちしております。</p>
       </div>
@@ -543,7 +675,11 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
 </main>
 
 <footer>
-  <p>© 2026 大連CADチーム All Rights Reserved.　/　DALIAN CAD TEAM · CHINA</p>
+  <div class="related">
+    <a href="cad-service.html"><span>詳しいサービス内容</span>RC造施工図の外注・CAD業務のご案内 →</a>
+    <a href="rc-structure-drawings.html"><span>対応図面の詳細</span>RC造躯体施工図の作成・外注 →</a>
+  </div>
+  <p style="margin-top:22px">© 2026 大連CADチーム All Rights Reserved.　/　DALIAN CAD TEAM · CHINA</p>
 </footer>
 
 <script>
@@ -557,6 +693,14 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   var header=document.querySelector('header');
   window.addEventListener('scroll',function(){
     header.style.boxShadow=window.scrollY>10?'0 6px 20px rgba(11,42,73,.08)':'none';
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      document.querySelectorAll('.faq-item').forEach(function(i){if(i!==item)i.classList.remove('open');});
+      item.classList.toggle('open');
+    });
   });
 })();
 </script>

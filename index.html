@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>建築施工図・設計図・設備施工図・BIMのご案内｜大連CADチーム</title>
-<meta name="description" content="大連CADチームは中国・大連を拠点とする専門CADチームです。RC造建築物の施工図を主力とし、建築設計図の詳細図、設備施工図、BIMモデリングなど幅広い業務に対応しています。総勢14名体制で社内ダブルチェックを経て納品いたします。">
+<title>建築施工図・設計図・設備施工図・BIMのご案内｜大連CADチーム｜初回無料</title>
+<meta name="description" content="RC造施工図を主力に、設計図・設備施工図・積算・BIMモデリングまで対応。総勢14名、施工図経験21年、日本語メール完備、社内ダブルチェックで納品。初回テスト作図は無料です。">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://dalian-sekouzu.github.io/">
 <link rel="preload" as="image" href="assets/hero-architecture.webp">
@@ -113,7 +113,10 @@ nav a:hover{color:var(--accent)}
 .eyebrow{font-size:12px;letter-spacing:.24em;color:#7FD4E8;margin-bottom:20px}
 .hero h1{font-size:clamp(34px,4.4vw,54px);line-height:1.42;letter-spacing:.02em;margin-bottom:18px;font-weight:800}
 .hero-sub{font-size:clamp(17px,2vw,22px);font-weight:700;color:#D9ECF6;margin-bottom:20px}
-.hero-text{max-width:700px;font-size:15px;line-height:2;color:#EDF4F9;margin-bottom:34px}
+.hero-text{max-width:700px;font-size:15px;line-height:2;color:#EDF4F9;margin-bottom:26px}
+.hero-trust{margin-top:16px;font-size:12px;color:#B9D9EA;letter-spacing:.02em}
+.hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.hero-badges span{font-size:11px;color:#D7ECF5;border:1px solid rgba(255,255,255,.28);padding:5px 10px;border-radius:2px}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-block;padding:14px 28px;border-radius:2px;background:#fff;color:var(--navy);font-weight:800;font-size:14px;transition:.25s}
 .btn:hover{background:#E7F0F6;transform:translateY(-2px)}
@@ -259,6 +262,16 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   .ex-grid{grid-template-columns:repeat(3,1fr)}
   .related{grid-template-columns:1fr}
 }
+/* sticky mobile contact bar */
+.mobile-bar{display:none}
+@media(max-width:640px){
+  .mobile-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:999;background:#fff;border-top:2px solid var(--accent);box-shadow:0 -4px 18px rgba(11,42,73,.14)}
+  .mobile-bar a{flex:1;text-align:center;padding:12px 4px;font-size:13px;font-weight:800;color:var(--navy)}
+  .mobile-bar a:first-child{background:var(--navy);color:#fff}
+  body{padding-bottom:52px}
+  .related{grid-template-columns:1fr}
+  .hero-badges span{font-size:10px}
+}
 @media(max-width:640px){
   .header-inner{padding:12px 16px;flex-direction:column;gap:8px}
   nav ul{flex-wrap:wrap;justify-content:center}
@@ -314,8 +327,14 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
       <p class="hero-sub">図面作成から社内確認まで、チーム体制で一貫対応いたします。</p>
       <p class="hero-text">中国・大連を拠点とする専門CADチームです。RC造建築物の施工図を主力とし、建築設計図の詳細図、設備施工図、BIMモデリングなど幅広い業務に対応しています。</p>
       <div class="hero-actions">
-        <a href="#contact" class="btn">お見積り・ご相談はこちら</a>
+        <a href="#contact" class="btn">初回テスト作図無料・お見積り依頼</a>
         <a href="#services" class="btn btn-ghost">業務内容を見る</a>
+      </div>
+      <p class="hero-trust">日本語メール対応 ／ 総勢14名体制 ／ 施工図経験21年 ／ 社内ダブルチェック</p>
+      <div class="hero-badges">
+        <span>✓ 初回テスト作図無料</span>
+        <span>✓ 平日・24時間の2窓口</span>
+        <span>✓ SWIFT日元送金対応</span>
       </div>
     </div>
   </section>
@@ -704,5 +723,9 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   });
 })();
 </script>
+<div class="mobile-bar">
+  <a href="mailto:wangqihua5212@outlook.com?subject=%E5%BB%BA%E7%AF%89%E6%96%BD%E5%B7%A5%E5%9B%B3%E3%83%BB%E8%A8%AD%E8%A8%88%E5%9B%B3%E3%83%BB%E8%A8%AD%E5%82%99%E6%96%BD%E5%B7%A5%E5%9B%B3%E3%83%BBBIM%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E7%9B%B8%E8%AB%87">メールで相談</a>
+  <a href="#contact">連絡先を見る</a>
+</div>
 </body>
 </html>

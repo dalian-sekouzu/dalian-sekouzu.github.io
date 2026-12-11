@@ -249,6 +249,12 @@ section{padding:96px 0}
 .related a:hover{background:rgba(255,255,255,.14)}
 .related a span{display:block;color:#A9C8DE;font-size:11px;letter-spacing:.1em;margin-bottom:4px}
 
+.col-sec{background:var(--mist);padding:70px 0}
+.col-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.col-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--accent);padding:22px 22px 24px;display:block;transition:.22s;font-size:15px;color:var(--navy);line-height:1.7;font-weight:700}
+.col-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(11,42,73,.09)}
+.col-card span{display:block;font-size:11px;color:var(--accent);letter-spacing:.1em;margin-bottom:9px;font-weight:400}
+.col-card small{display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:10px;line-height:1.75}
 footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-size:12px}
 
 @media(max-width:980px){
@@ -261,6 +267,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   .flow::before{display:none}
   .ex-grid{grid-template-columns:repeat(3,1fr)}
   .related{grid-template-columns:1fr}
+  .col-grid{grid-template-columns:repeat(2,1fr)}
 }
 /* sticky mobile contact bar */
 .mobile-bar{display:none}
@@ -270,6 +277,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   .mobile-bar a:first-child{background:var(--navy);color:#fff}
   body{padding-bottom:52px}
   .related{grid-template-columns:1fr}
+  .col-grid{grid-template-columns:1fr}
   .hero-badges span{font-size:10px}
 }
 @media(max-width:640px){
@@ -308,6 +316,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         <li><a href="#quality">品質管理</a></li>
         <li><a href="#workflow">ご依頼の流れ</a></li>
         <li><a href="#price">料金</a></li>
+        <li><a href="#column">コラム</a></li>
         <li><a href="#contact">お問い合わせ</a></li>
       </ul>
     </nav>
@@ -670,11 +679,29 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   }
   </script>
 
+  <!-- COLUMN -->
+  <section class="col-sec" id="column">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div class="sec-label">09 / COLUMN</div>
+        <h2>施工図・CADのコラム</h2>
+        <p>料金の考え方や納期のポイントなど、外注前に役立つ情報をまとめています。</p>
+      </div>
+      <div class="col-grid">
+        <a class="col-card" href="column-price.html"><span>料金・見積り</span>建築施工図の外注料金はいくら？<small>枚数単価と時間単価の考え方、数量割引のポイント。</small></a>
+        <a class="col-card" href="column-duration.html"><span>納期・進行</span>RC造施工図の作成期間はどれくらい？<small>期間を左右する要素と、手戻りを減らす進め方。</small></a>
+        <a class="col-card" href="column-cad-trace.html"><span>CADトレース</span>PDF→CADの料金と発注の注意点<small>解像度・縮尺・レイヤーなど、精度を左右する確認点。</small></a>
+        <a class="col-card" href="column-bim.html"><span>BIM</span>BIM（Revit）モデリングの外注ガイド<small>干渉チェック・納まり検討の進め方と料金。</small></a>
+        <a class="col-card" href="column-mep.html"><span>設備・積算</span>設備施工図・積算の外注ガイド<small>機械設備の施工図、数量拾い出しとExcel集計。</small></a>
+      </div>
+    </div>
+  </section>
+
   <!-- CONTACT -->
   <section class="contact" id="contact">
     <div class="container reveal">
       <div class="sec-head">
-        <div class="sec-label">09 / CONTACT</div>
+        <div class="sec-label">10 / CONTACT</div>
         <h2>お問い合わせ</h2>
         <p>建築施工図・設計図・設備施工図・BIMモデリングに関するご相談をお待ちしております。</p>
       </div>

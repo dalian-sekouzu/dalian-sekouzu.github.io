@@ -3,7 +3,7 @@
 import json, os
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-SITE = "https://dalian-sekouzu.github.io"
+SITE = "https://dalian-sekouzu.com"
 DATE = "2026-12-11"
 
 STYLE = r"""

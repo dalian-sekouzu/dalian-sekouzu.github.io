@@ -40,6 +40,18 @@
       }
     },
     {
+      "@type": "VideoObject",
+      "@id": "https://dalian-sekouzu.com/#company-video",
+      "name": "【会社案内】大連CADチーム｜建築施工図・設計図・BIMの作図チーム",
+      "description": "大連CADチームの会社案内です。建築施工図を中心に、図面作成から社内確認までチーム体制で一貫対応しています。",
+      "thumbnailUrl": "https://dalian-sekouzu.com/assets/company-video.jpg",
+      "contentUrl": "https://www.youtube.com/watch?v=rXKJUDg5woA",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/rXKJUDg5woA",
+      "uploadDate": "2026-12-16",
+      "duration": "PT57S",
+      "publisher": { "@id": "https://dalian-sekouzu.com/#organization" }
+    },
+    {
       "@type": "WebSite",
       "@id": "https://dalian-sekouzu.com/#website",
       "url": "https://dalian-sekouzu.com/",
@@ -155,6 +167,20 @@ section{padding:96px 0}
 .about-note ul{list-style:none;font-size:14px;color:#4E5D6B}
 .about-note li{padding:4px 0}
 .about-note li b{color:var(--navy)}
+
+/* company video */
+.video-sec{background:var(--deep);color:#fff}
+.video-sec .sec-head h2{color:#fff}
+.video-sec .sec-head p{color:#A9C4D9}
+.video-frame{position:relative;max-width:880px;margin:0 auto;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.35);cursor:pointer;overflow:hidden}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease,opacity .3s}
+.video-frame:hover .video-cover{transform:scale(1.02)}
+.video-frame .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;transition:.25s;box-shadow:0 6px 24px rgba(0,0,0,.4)}
+.video-frame:hover .play{background:#fff;transform:translate(-50%,-50%) scale(1.08)}
+.video-frame .play::after{content:"";border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--navy);margin-left:6px}
+.video-cap{text-align:center;margin-top:18px;font-size:13px;color:#A9C4D9}
+.video-cap b{color:#fff}
 
 /* services */
 .bg-mist{background:var(--mist)}
@@ -314,6 +340,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
     <nav aria-label="メインナビゲーション">
       <ul>
         <li><a href="#about">チーム概要</a></li>
+        <li><a href="#video">会社案内動画</a></li>
         <li><a href="#services">業務内容</a></li>
         <li><a href="#quality">品質管理</a></li>
         <li><a href="#workflow">ご依頼の流れ</a></li>
@@ -340,6 +367,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
       <div class="hero-actions">
         <a href="#contact" class="btn">初回テスト作図無料・お見積り依頼</a>
         <a href="#services" class="btn btn-ghost">業務内容を見る</a>
+        <a href="#video" class="btn btn-ghost">▶ 会社案内動画（57秒）</a>
       </div>
       <p class="hero-trust">日本語メール対応 ／ 総勢14名体制 ／ 施工図経験21年 ／ 社内ダブルチェック</p>
       <div class="hero-badges">
@@ -391,6 +419,22 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- COMPANY VIDEO -->
+  <section class="video-sec" id="video">
+    <div class="container reveal">
+      <div class="sec-head">
+        <div class="sec-label">COMPANY FILM</div>
+        <h2>会社案内動画</h2>
+        <p>チームの概要と対応業務を、57秒の動画でご紹介します。</p>
+      </div>
+      <div class="video-frame" id="videoFrame" role="button" tabindex="0" aria-label="会社案内動画を再生">
+        <img class="video-cover" src="assets/company-video.jpg" alt="大連CADチーム会社案内動画のサムネイル">
+        <span class="play" aria-hidden="true"></span>
+      </div>
+      <p class="video-cap"><b>一枚の図面に、21年の経験を。</b>　音声あり（BGM）／字幕なし</p>
     </div>
   </section>
 
@@ -747,6 +791,25 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
       item.classList.toggle('open');
     });
   });
+
+  // 会社案内動画：クリックで YouTube を読み込む（初期表示は軽量なサムネイル）
+  var vf=document.getElementById('videoFrame');
+  if(vf){
+    function playVideo(){
+      if(vf.dataset.loaded)return;
+      vf.dataset.loaded='1';
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/rXKJUDg5woA?autoplay=1&rel=0&modestbranding=1';
+      f.title='大連CADチーム会社案内動画';
+      f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+      f.setAttribute('allowfullscreen','');
+      vf.innerHTML='';
+      vf.appendChild(f);
+      vf.style.cursor='default';
+    }
+    vf.addEventListener('click',playVideo);
+    vf.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();playVideo();}});
+  }
 })();
 </script>
 <div class="mobile-bar">

@@ -45,9 +45,8 @@
       "name": "【会社案内】大連CADチーム｜建築施工図・設計図・BIMの作図チーム",
       "description": "大連CADチームの会社案内です。建築施工図を中心に、図面作成から社内確認までチーム体制で一貫対応しています。",
       "thumbnailUrl": "https://dalian-sekouzu.com/assets/company-video.jpg",
-      "contentUrl": "https://www.youtube.com/watch?v=rXKJUDg5woA",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/rXKJUDg5woA",
-      "uploadDate": "2026-12-16",
+      "contentUrl": "https://dalian-sekouzu.com/assets/company-intro.mp4",
+      "uploadDate": "2026-12-17",
       "duration": "PT57S",
       "publisher": { "@id": "https://dalian-sekouzu.com/#organization" }
     },
@@ -174,8 +173,11 @@ section{padding:96px 0}
 .video-sec .sec-head p{color:#A9C4D9}
 .video-frame{position:relative;max-width:880px;margin:0 auto;aspect-ratio:16/9;background:#000;border:1px solid rgba(255,255,255,.16);box-shadow:0 24px 60px rgba(0,0,0,.35);cursor:pointer;overflow:hidden}
 .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
 .video-cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease,opacity .3s}
 .video-frame:hover .video-cover{transform:scale(1.02)}
+.video-yt{display:inline-block;margin-top:10px;font-size:12.5px;color:#A9C4D9;text-decoration:underline;text-underline-offset:3px}
+.video-yt:hover{color:#fff}
 .video-frame .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;transition:.25s;box-shadow:0 6px 24px rgba(0,0,0,.4)}
 .video-frame:hover .play{background:#fff;transform:translate(-50%,-50%) scale(1.08)}
 .video-frame .play::after{content:"";border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent var(--navy);margin-left:6px}
@@ -435,6 +437,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         <span class="play" aria-hidden="true"></span>
       </div>
       <p class="video-cap"><b>一枚の図面に、21年の経験を。</b>　音声あり（BGM）／字幕なし</p>
+      <p style="text-align:center;margin-top:6px"><a class="video-yt" href="https://www.youtube.com/watch?v=rXKJUDg5woA" target="_blank" rel="noopener">YouTube でもご覧いただけます ↗</a></p>
     </div>
   </section>
 
@@ -792,19 +795,25 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
     });
   });
 
-  // 会社案内動画：クリックで YouTube を読み込む（初期表示は軽量なサムネイル）
+  // 会社案内動画：クリックでローカルの高画質動画（1080p）を再生（初期表示は軽量なサムネイル）
   var vf=document.getElementById('videoFrame');
   if(vf){
     function playVideo(){
       if(vf.dataset.loaded)return;
       vf.dataset.loaded='1';
-      var f=document.createElement('iframe');
-      f.src='https://www.youtube-nocookie.com/embed/rXKJUDg5woA?autoplay=1&rel=0&modestbranding=1';
-      f.title='大連CADチーム会社案内動画';
-      f.setAttribute('allow','accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
-      f.setAttribute('allowfullscreen','');
-      vf.innerHTML='';
-      vf.appendChild(f);
+      var v=document.createElement('video');
+      v.src='assets/company-intro.mp4';
+      v.controls=true;
+      v.autoplay=true;
+      v.playsInline=true;
+      v.preload='auto';
+      v.setAttribute('aria-label','大連CADチーム会社案内動画');
+      var cover=vf.querySelector('.video-cover');
+      var play=vf.querySelector('.play');
+      if(cover)cover.remove();
+      if(play)play.remove();
+      vf.appendChild(v);
+      v.play().catch(function(){});
       vf.style.cursor='default';
     }
     vf.addEventListener('click',playVideo);

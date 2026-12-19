@@ -114,6 +114,16 @@ nav ul{display:flex;gap:22px;list-style:none;font-size:13px}
 nav a{color:#3B4A59;transition:color .2s}
 nav a:hover{color:var(--accent)}
 
+/* anniversary campaign banner */
+.campaign{background:linear-gradient(90deg,#0B2A49 0%,#123A63 55%,#0C4E63 100%);color:#fff;border-bottom:3px solid #E0A13A}
+.campaign-inner{max-width:1280px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.campaign-tag{background:#E0A13A;color:#3B2A0B;font-weight:800;font-size:11px;letter-spacing:.08em;padding:5px 11px;border-radius:2px;white-space:nowrap}
+.campaign-txt{font-size:13px;line-height:1.7;flex:1;min-width:240px}
+.campaign-txt b{color:#FFD98A;font-size:15px}
+.campaign-txt .cp-sub{color:#B9D4E8;font-size:11px}
+.campaign-btn{background:#fff;color:var(--navy);font-weight:800;font-size:12px;padding:8px 16px;border-radius:2px;white-space:nowrap;transition:.2s}
+.campaign-btn:hover{background:#FFD98A}
+
 /* hero */
 .hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;background:var(--deep)}
 .hero-media{position:absolute;inset:0;background:url("assets/hero-architecture.webp") center/cover no-repeat}
@@ -336,6 +346,17 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
 </style>
 </head>
 <body>
+
+<!-- ANNIVERSARY CAMPAIGN -->
+<div class="campaign">
+  <div class="campaign-inner">
+    <span class="campaign-tag">設立1周年記念</span>
+    <div class="campaign-txt">
+      2027年1月31日までにお問い合わせいただいたお客様は、<b>全業務が半年間20%OFF</b>。<span class="cp-sub">キャンペーン終了後は通常料金に戻ります。</span>
+    </div>
+    <a href="#contact" class="campaign-btn">キャンペーンを利用する →</a>
+  </div>
+</div>
 
 <header>
   <div class="header-inner">
@@ -595,13 +616,13 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         </article>
         <article class="price-card">
           <h3>2. CADトレース（PDFからCADへの変換）</h3>
-          <div class="price-row"><span>1～49枚</span><strong>10,000<em>円／枚</em></strong></div>
-          <div class="price-row"><span>50枚以上</span><strong>9,000<em>円／枚</em></strong></div>
+          <div class="price-row"><span>1～49枚</span><strong>12,000<em>円／枚</em></strong></div>
+          <div class="price-row"><span>50枚以上</span><strong>10,800<em>円／枚</em></strong></div>
           <p class="note">※特殊図面・大型図面・複雑な図面については別途お見積りいたします。</p>
         </article>
         <article class="price-card">
           <h3>3. 竣工図作成・図面修正</h3>
-          <div class="price-row"><span>竣工図作成・図面修正</span><strong>1,500<em>円／時間～</em></strong></div>
+          <div class="price-row"><span>竣工図作成・図面修正</span><strong>1,800<em>円／時間～</em></strong></div>
           <p class="note">※作業内容・修正範囲を確認したうえで、お見積りいたします。</p>
         </article>
         <article class="price-card">
@@ -612,12 +633,12 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         </article>
         <article class="price-card hourly">
           <h3>5. 設備施工図作成</h3>
-          <div class="price-row"><span>設備施工図作成</span><strong class="range">2,900～3,300<em>円／時間</em></strong></div>
+          <div class="price-row"><span>設備施工図作成</span><strong class="range">3,500～4,000<em>円／時間</em></strong></div>
           <p class="note">※図面の難易度・種類・作業量に応じて、上記レンジ内で個別にお見積りいたします。</p>
         </article>
         <article class="price-card hourly">
           <h3>6. BIM・Revit業務</h3>
-          <div class="price-row"><span>BIM・Revit業務</span><strong class="range">3,300～3,600<em>円／時間</em></strong></div>
+          <div class="price-row"><span>BIM・Revit業務</span><strong class="range">4,000～4,300<em>円／時間</em></strong></div>
           <p class="note">※モデルの規模・LOD・作業範囲に応じて、上記レンジ内で個別にお見積りいたします。</p>
         </article>
       </div>
@@ -702,19 +723,19 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">施工図作成の料金の目安を教えてください。</button>
-          <div class="faq-a">建築施工図は月間1～50枚が15,000円／枚、51枚以上が14,000円／枚です（A1・A2・A3共通）。CADトレースは10,000円／枚～、竣工図作成・図面修正は1,500円／時間～です。図面の内容や作業量により個別にお見積りいたします。</div>
+          <div class="faq-a">建築施工図は月間1～50枚が15,000円／枚、51枚以上が14,000円／枚です（A1・A2・A3共通）。CADトレースは12,000円／枚～、竣工図作成・図面修正は1,800円／時間～です。図面の内容や作業量により個別にお見積りいたします。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">PDFや画像からのCADトレースも依頼できますか？</button>
-          <div class="faq-a">はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は10,000円／枚～（50枚以上は9,000円／枚）です。特殊図面・大型図面・複雑な図面については別途お見積りいたします。</div>
+          <div class="faq-a">はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は12,000円／枚～（50枚以上は10,800円／枚）です。特殊図面・大型図面・複雑な図面については別途お見積りいたします。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">設備施工図にも対応していますか？</button>
-          <div class="faq-a">はい、機械設備（空調・換気・衛生配管）の施工図作成・竣工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍しています。料金は2,900～3,300円／時間（図面の難易度により変動）です。なお、電気設備の専門業務は現在お受けしておりません。</div>
+          <div class="faq-a">はい、機械設備（空調・換気・衛生配管）の施工図作成・竣工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍しています。料金は3,500～4,000円／時間（図面の難易度により変動）です。なお、電気設備の専門業務は現在お受けしておりません。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">BIM（Revit）のモデリングは可能ですか？</button>
-          <div class="faq-a">はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。意匠図・構造施工図を基に高精度なモデルを作成します。BIM専任1名が担当し、料金は3,300～3,600円／時間（モデル規模・LODにより変動）です。</div>
+          <div class="faq-a">はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。意匠図・構造施工図を基に高精度なモデルを作成します。BIM専任1名が担当し、料金は4,000～4,300円／時間（モデル規模・LODにより変動）です。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">日本語でのやり取りはできますか？</button>
@@ -733,10 +754,10 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
     "@type": "FAQPage",
     "mainEntity": [
       {"@type":"Question","name":"RC造施工図の外注に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、対応しています。基礎伏図・床伏図・屋根伏図・見上図・階段躯体図などの躯体施工図に加え、平面詳細図・展開図・天井伏図などの意匠仕上施工図も作成いたします。"}},
-      {"@type":"Question","name":"施工図作成の料金の目安を教えてください。","acceptedAnswer":{"@type":"Answer","text":"建築施工図は月間1～50枚が15,000円／枚、51枚以上が14,000円／枚です（A1・A2・A3共通）。CADトレースは10,000円／枚～、竣工図作成・図面修正は1,500円／時間～です。"}},
-      {"@type":"Question","name":"PDFや画像からのCADトレースも依頼できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は10,000円／枚～（50枚以上は9,000円／枚）です。"}},
-      {"@type":"Question","name":"設備施工図にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、機械設備（空調・換気・衛生配管）の施工図作成・竣工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍しています。料金は2,900～3,300円／時間です。"}},
-      {"@type":"Question","name":"BIM（Revit）のモデリングは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。料金は3,300～3,600円／時間です。"}},
+      {"@type":"Question","name":"施工図作成の料金の目安を教えてください。","acceptedAnswer":{"@type":"Answer","text":"建築施工図は月間1～50枚が15,000円／枚、51枚以上が14,000円／枚です（A1・A2・A3共通）。CADトレースは12,000円／枚～、竣工図作成・図面修正は1,800円／時間～です。"}},
+      {"@type":"Question","name":"PDFや画像からのCADトレースも依頼できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は12,000円／枚～（50枚以上は10,800円／枚）です。"}},
+      {"@type":"Question","name":"設備施工図にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、機械設備（空調・換気・衛生配管）の施工図作成・竣工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍しています。料金は3,500～4,000円／時間です。"}},
+      {"@type":"Question","name":"BIM（Revit）のモデリングは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。料金は4,000～4,300円／時間です。"}},
       {"@type":"Question","name":"日本語でのやり取りはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、日本語でのメールによるご連絡・確認に完全対応しています。時差のないメールベースでやり取りを行います。"}},
       {"@type":"Question","name":"初回のテスト作図はできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、実力をご確認いただくため、初回のテスト作図を無料で承ります。お支払いはSWIFTによる海外銀行送金（日本円）に対応可能です。"}}
     ]

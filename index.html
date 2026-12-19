@@ -115,14 +115,18 @@ nav a{color:#3B4A59;transition:color .2s}
 nav a:hover{color:var(--accent)}
 
 /* anniversary campaign banner */
-.campaign{background:linear-gradient(90deg,#0B2A49 0%,#123A63 55%,#0C4E63 100%);color:#fff;border-bottom:3px solid #E0A13A}
-.campaign-inner{max-width:1280px;margin:0 auto;padding:11px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.campaign-tag{background:#E0A13A;color:#3B2A0B;font-weight:800;font-size:11px;letter-spacing:.08em;padding:5px 11px;border-radius:2px;white-space:nowrap}
-.campaign-txt{font-size:13px;line-height:1.7;flex:1;min-width:240px}
-.campaign-txt b{color:#FFD98A;font-size:15px}
-.campaign-txt .cp-sub{color:#B9D4E8;font-size:11px}
-.campaign-btn{background:#fff;color:var(--navy);font-weight:800;font-size:12px;padding:8px 16px;border-radius:2px;white-space:nowrap;transition:.2s}
-.campaign-btn:hover{background:#FFD98A}
+.campaign{background:linear-gradient(100deg,#6B1606 0%,#9C2606 38%,#C2430A 68%,#7A1C04 100%);color:#fff;border-bottom:4px solid #FFCB4D;box-shadow:0 5px 18px rgba(0,0,0,.2);position:relative;overflow:hidden}
+.campaign::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 26px,rgba(255,255,255,.05) 26px 52px);pointer-events:none}
+.campaign-inner{max-width:1280px;margin:0 auto;padding:16px 28px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;position:relative;z-index:1}
+.campaign-tag{background:linear-gradient(180deg,#FFE07A,#F5A623);color:#4A2200;font-weight:900;font-size:14px;letter-spacing:.06em;padding:9px 15px;border-radius:4px;white-space:nowrap;box-shadow:0 2px 0 #B36B00,0 3px 10px rgba(0,0,0,.25)}
+.campaign-txt{font-size:16px;line-height:1.55;flex:1;min-width:260px;font-weight:600}
+.campaign-txt b{color:#FFF3C4;font-size:17px;font-weight:700}
+.campaign-txt .cp-off{display:inline-block;color:#5A2A00;background:linear-gradient(180deg,#FFECB0,#FFC63A);font-size:26px;font-weight:900;padding:1px 11px;margin:0 5px;border-radius:4px;box-shadow:0 2px 0 #C98A00;letter-spacing:.01em;animation:cpPulse 2.4s ease-in-out infinite}
+.campaign-txt .cp-sub{display:block;color:#FFD9B0;font-size:12px;margin-top:3px;font-weight:400}
+.campaign-btn{background:linear-gradient(180deg,#FFE9A8,#FFC93C);color:#5A2A00;font-weight:900;font-size:14px;padding:12px 22px;border-radius:4px;white-space:nowrap;box-shadow:0 3px 0 #C98A00,0 4px 12px rgba(0,0,0,.25);transition:.2s}
+.campaign-btn:hover{background:#fff;transform:translateY(-1px)}
+@keyframes cpPulse{0%,100%{box-shadow:0 2px 0 #C98A00,0 0 0 rgba(255,214,90,0)}50%{box-shadow:0 2px 0 #C98A00,0 0 16px rgba(255,214,90,.85)}}
+@media(max-width:640px){.campaign-inner{padding:14px 18px;gap:12px}.campaign-txt{font-size:14px}.campaign-txt b{font-size:15px}.campaign-txt .cp-off{font-size:21px}.campaign-btn{font-size:13px;padding:10px 16px}}
 
 /* hero */
 .hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden;background:var(--deep)}
@@ -352,7 +356,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   <div class="campaign-inner">
     <span class="campaign-tag">設立1周年記念</span>
     <div class="campaign-txt">
-      2027年1月31日までにお問い合わせいただいたお客様は、<b>全業務が半年間20%OFF</b>。<span class="cp-sub">キャンペーン終了後は通常料金に戻ります。</span>
+      2027年1月31日までにお問い合わせいただいたお客様は、<b>全業務が半年間<span class="cp-off">20%OFF</span></b>。<span class="cp-sub">キャンペーン終了後は通常料金に戻ります。</span>
     </div>
     <a href="#contact" class="campaign-btn">キャンペーンを利用する →</a>
   </div>

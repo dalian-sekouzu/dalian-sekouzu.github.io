@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dalian-sekouzu.com/">
 <meta property="og:title" content="建築施工図の作成なら、大連CADチーム｜RC造・S造・SRC造｜14名体制">
-<meta property="og:description" content="中国・大連を拠点とする建築施工図チーム。チーム総勢14名、作図担当13名（全員10年以上）、作図から社内検査まで一貫対応します。">
+<meta property="og:description" content="中国・大連を拠点とする建築施工図チーム。チーム総勢14名、作図から社内検査まで一貫対応します。">
 <meta property="og:image" content="https://dalian-sekouzu.com/assets/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="建築施工図の作成なら、大連CADチーム｜RC造・S造・SRC造｜14名体制">
@@ -137,7 +137,7 @@ nav a:hover{color:var(--accent)}
 
 /* stats */
 .stats{background:var(--navy);color:#fff}
-.stats-inner{width:min(var(--max),calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr)}
+.stats-inner{width:min(var(--max),calc(100% - 48px));margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
 .stat{padding:34px 22px;border-right:1px solid rgba(255,255,255,.16)}
 .stat:first-child{padding-left:0}
 .stat:last-child{border-right:0}
@@ -226,17 +226,16 @@ section{padding:96px 0}
 .step p{font-size:12px;color:var(--muted);line-height:1.7}
 
 /* price */
-.price-layout{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.price-card{background:#fff;border:1px solid var(--line);padding:26px 28px}
-.price-card h3{font-size:18px;color:var(--navy);margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
-.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;font-size:14px;color:#4E5D6B}
-.price-row span:first-child{flex:1}
-.price-row strong{font-family:Arial,"Yu Gothic",sans-serif;font-size:21px;color:var(--navy);white-space:nowrap}
-.price-row strong em{font-style:normal;font-size:12px;margin-left:3px;color:var(--muted)}
-.price-card .note{font-size:12px;color:var(--muted);margin-top:10px}
-.price-card.hourly strong{color:var(--accent)}
-.price-row strong.range{font-size:17px}
-@media(max-width:600px){.price-row strong.range{font-size:15px}.price-row{gap:8px}}
+.ptable{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+.ptable th,.ptable td{padding:13px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;color:#4E5D6B}
+.ptable thead th{background:var(--navy);color:#fff;font-size:13px;font-weight:600;letter-spacing:.04em}
+.ptable tbody tr:last-child td{border-bottom:none}
+.ptable td.cat{font-weight:700;color:var(--navy);white-space:nowrap;width:20%}
+.ptable td.price{text-align:right;white-space:nowrap;font-family:Arial,"Yu Gothic",sans-serif;font-size:18px;font-weight:700;color:var(--navy)}
+.ptable td.price em{font-style:normal;font-size:12px;font-weight:400;color:var(--muted);margin-left:3px}
+.ptable tr.hourly td.price{color:var(--accent)}
+.ptable tr.grp td{background:#EDF3F8;font-size:12px;font-weight:700;color:var(--navy);letter-spacing:.06em;padding:8px 18px}
+@media(max-width:600px){.ptable th,.ptable td{padding:9px 8px;font-size:12px}.ptable td.price{font-size:13px}.ptable td.cat{width:34%;white-space:nowrap}}
 .price-bottom{margin-top:22px;font-size:12px;color:var(--muted);line-height:1.9}
 
 /* examples */
@@ -370,13 +369,13 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
       <p class="eyebrow">DALIAN CAD TEAM · CHINA</p>
       <h1>建築施工図の作成なら、大連CADチーム</h1>
       <p class="hero-sub">RC造・S造・SRC造の施工図を中心に、14名体制で作図から社内検査まで一貫して対応します。</p>
-      <p class="hero-text">中国・大連を拠点とする建築施工図チームです。チーム総勢14名（作図担当13名＋品質管理・窓口担当1名）、作図担当者は全員10年以上のCAD実務経験者。施工図実務経験21年の責任者が、作図前の内容確認から作図後の社内検査まで一貫して管理します。</p>
+      <p class="hero-text">中国・大連を拠点とする建築施工図チームです。チーム総勢14名、作図担当者は全員10年以上のCAD実務経験者。施工図実務経験21年の責任者が、作図前の内容確認から作図後の社内検査まで一貫して管理します。</p>
       <div class="hero-actions">
         <a href="#contact" class="btn">お見積り・ご相談はこちら</a>
         <a href="#services" class="btn btn-ghost">業務内容を見る</a>
         <a href="#video" class="btn btn-ghost">▶ 会社案内動画（57秒）</a>
       </div>
-      <p class="hero-trust">中国・大連を拠点とする建築施工図チーム ／ チーム総勢14名 ／ 作図担当13名（全員10年以上） ／ 施工図経験21年の責任者 ／ 日本語メール対応</p>
+      <p class="hero-trust">中国・大連を拠点とする建築施工図チーム ／ チーム総勢14名 ／ 施工図経験21年の責任者 ／ 日本語メール対応</p>
       <div class="hero-badges">
         <span>✓ 初回テスト作図については、お気軽にお問い合わせください</span>
         <span>✓ 日本語メール対応</span>
@@ -389,12 +388,11 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   <div class="stats">
     <div class="stats-inner">
       <div class="stat"><b>14<span>名</span></b><small>チーム総勢（2025年チーム発足）</small></div>
-      <div class="stat"><b>13<span>名</span></b><small>作図担当（全員10年以上）</small></div>
       <div class="stat"><b>21<span>年</span></b><small>責任者・施工図実務経験</small></div>
       <div class="stat"><b>15<span>年</span></b><small>責任者・図面検査経験</small></div>
       <div class="stat"><b>3,000<span>枚～</span></b><small>年間検査図面数（前職）</small></div>
     </div>
-    <p class="stats-note">※作図担当13名は全員10年以上のCAD実務経験者です。責任者は21年間のJw_cad・AutoCAD経験と15年間の図面検査経験を持ち、前職で年間約3,000枚の新規図面を検査、15年累計で2,900件以上のプロジェクトを担当しました。また、過去に14名体制のチームを率いていました。</p>
+    <p class="stats-note">※作図担当は全員10年以上のCAD実務経験者です。責任者は21年間のJw_cad・AutoCAD経験と15年間の図面検査経験を持ち、前職で年間約3,000枚の新規図面を検査、15年累計で2,900件以上のプロジェクトを担当しました。また、過去に14名体制のチームを率いていました。</p>
   </div>
 
   <!-- ABOUT -->
@@ -411,19 +409,19 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
           <p class="accent">中国・大連を拠点とする建築施工図チームです。</p>
           <p>RC造・S造・SRC造の施工図を中心に、基礎伏図・基礎平面図・床伏図・躯体見上図・階段図・断面図・平面詳細図・天井伏図・立面タイル割付図・配筋検討図などに対応しています。ホテル、空港、工場、病院、住宅などの項目に携わってきました。</p>
           <p>建築設計図は補助的に承り、設備施工図・BIM・Revit・CADトレースにも対応します。作図から社内検査まで一貫して管理し、日本語メールでやり取りいたします。</p>
-          <p>※記載の21年・15年・年間約3,000枚・2,900件以上は責任者個人の経験であり、作図担当13名全員の経験ではありません。作図担当は全員10年以上のCAD実務経験者です。</p>
+          <p>※記載の21年・15年・年間約3,000枚・2,900件以上は責任者個人の経験であり、作図担当全員の経験ではありません。作図担当は全員10年以上のCAD実務経験者です。</p>
         </div>
         <div class="about-visual">
           <img src="assets/team-site.webp" alt="日本のRC造建築現場で図面を確認する様子">
           <div class="about-note">
             <h4>チーム総勢14名</h4>
             <ul>
-              <li>作図担当 <b>13名</b> ＋ 品質管理・窓口担当 <b>1名</b>（2025年チーム発足）</li>
-              <li>作図担当13名：全員 <b>10年以上</b>のCAD実務経験</li>
+              <li>2025年チーム発足</li>
+              <li>作図担当：全員 <b>10年以上</b>のCAD実務経験</li>
               <li>責任者：施工図経験 <b>21年</b>／Jw_cad・AutoCAD <b>21年</b>／図面検査 <b>15年</b>／過去14名体制のチームを率いる</li>
               <li>設計図担当：10年以上の設計図作成経験</li>
-              <li>設備専任 <b>3名</b>：設備図チェック経験 <b>20年</b>（元検査課長）ほか</li>
-              <li>BIM専任 <b>1名</b>：<b>19年</b>の建築施工図経験 ＋ <b>7年</b>のRevit実務経験</li>
+              <li>設備担当：設備図チェック経験 <b>20年</b>（元検査課長）</li>
+              <li>BIM担当：<b>19年</b>の建築施工図経験 ＋ <b>7年</b>のRevit実務経験</li>
             </ul>
           </div>
         </div>
@@ -465,7 +463,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
             <li>基礎伏図・基礎平面図／床伏図／躯体見上図</li>
             <li>階段図・断面図／平面詳細図／天井伏図</li>
             <li>立面タイル割付図／配筋検討図</li>
-            <li>責任者の施工図経験 <b>21年</b>／作図担当13名は全員10年以上</li>
+            <li>責任者の施工図経験 <b>21年</b>／作図担当は全員10年以上</li>
           </ul>
         </article>
         <article class="card">
@@ -482,7 +480,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
           <h3>設備施工図</h3>
           <p>機械設備（空調・換気・衛生配管）の施工図作成、竣工図作成。</p>
           <ul>
-            <li>設備図チェック経験 <b>20年</b>（元検査課長）／設備専任 3名（15年以上の実務経験者も在籍）</li>
+            <li>設備図チェック経験 <b>20年</b>（元検査課長）／15年以上の実務経験者も在籍</li>
             <li>対応ソフト：AutoCAD、Tfas（主力）、Rebro（基本操作）</li>
           </ul>
           <p class="caution">※基本設計・実施設計および電気設備専門業務は現在お受けしておりません。</p>
@@ -493,7 +491,7 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
           <p>クライアント提供の意匠図および構造施工図を基に、Revitを使用して高精度な3次元モデルを作成します。</p>
           <ul>
             <li>3次元モデリング／干渉チェック／3次元納まりの検討</li>
-            <li>BIM専任 1名：19年間の建築施工図経験 ＋ 7年間のRevit実務経験</li>
+            <li>BIM担当：19年間の建築施工図経験 ＋ 7年間のRevit実務経験</li>
             <li>対応ソフト：Autodesk Revit</li>
           </ul>
         </article>
@@ -593,39 +591,22 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         <h2>料金の目安（日本円）</h2>
         <p>ご依頼内容や図面の難易度に応じて、正式なお見積りをご提示いたします。</p>
       </div>
-      <div class="price-layout">
-        <article class="price-card">
-          <h3>1. A1 建築施工図</h3>
-          <div class="price-row"><span>A1サイズ</span><strong>12,000<em>円～／枚</em></strong></div>
-          <p class="note">※図面の内容・複雑さ・作業量に応じてお見積りいたします。</p>
-        </article>
-        <article class="price-card">
-          <h3>2. A2 建築施工図</h3>
-          <div class="price-row"><span>A2サイズ</span><strong>9,000<em>円～／枚</em></strong></div>
-          <p class="note">※図面の内容・複雑さ・作業量に応じてお見積りいたします。</p>
-        </article>
-        <article class="price-card">
-          <h3>3. A3 建築施工図</h3>
-          <div class="price-row"><span>A3サイズ</span><strong>8,000<em>円～／枚</em></strong></div>
-          <p class="note">※図面の内容・複雑さ・作業量に応じてお見積りいたします。</p>
-        </article>
-        <article class="price-card hourly">
-          <h3>4. CADトレース</h3>
-          <div class="price-row"><span>実作業時間</span><strong>1,500<em>円～／時間</em></strong></div>
-          <p class="note">※実際の作業内容および工時に基づいてお見積りいたします。</p>
-        </article>
-        <article class="price-card hourly">
-          <h3>5. 設備施工図</h3>
-          <div class="price-row"><span>実作業時間</span><strong>2,800<em>円～／時間</em></strong></div>
-          <p class="note">※実際の作業時間に基づいてお見積りいたします。</p>
-        </article>
-        <article class="price-card hourly">
-          <h3>6. BIM・Revit</h3>
-          <div class="price-row"><span>実作業時間</span><strong>2,800<em>円～／時間</em></strong></div>
-          <p class="note">※モデルの規模・LOD・作業範囲を確認のうえお見積りいたします。</p>
-        </article>
-      </div>
-      <p class="price-bottom">※上記は開始参考価格です。建築施工図は図面寸法・内容・複雑さ・作業量、CADトレースは作業内容と工時、設備施工図およびBIMは実際の作業時間に応じてお見積りいたします。<br>※大規模案件・批量案件・長期ご協業については別途ご相談いたします。※建築設計図は個別にお見積りいたします。※税金の取扱いはお見積り時にご案内いたします。※作図後、社内検査を行ったうえで納品いたします。</p>
+      <table class="ptable">
+        <thead><tr><th>業務項目</th><th>内容</th><th style="text-align:right">料金</th></tr></thead>
+        <tbody>
+          <tr class="grp"><td colspan="3">■ 枚数単価（建築図面）</td></tr>
+          <tr><td class="cat">建築施工図</td><td>A1サイズ</td><td class="price">12,000<em>円～／枚</em></td></tr>
+          <tr><td class="cat">建築施工図</td><td>A2サイズ</td><td class="price">9,000<em>円～／枚</em></td></tr>
+          <tr><td class="cat">建築施工図</td><td>A3サイズ</td><td class="price">8,000<em>円～／枚</em></td></tr>
+          <tr><td class="cat">建築設計図</td><td>A2 詳細図（平面詳細図・矩計図など）</td><td class="price">11,000<em>円～／枚</em></td></tr>
+          <tr><td class="cat">建築設計図</td><td>A2 簡単な間取り図・展開図など</td><td class="price">10,000<em>円～／枚</em></td></tr>
+          <tr class="grp"><td colspan="3">■ 時間単価</td></tr>
+          <tr class="hourly"><td class="cat">CADトレース</td><td>実作業時間</td><td class="price">1,500<em>円～／時間</em></td></tr>
+          <tr class="hourly"><td class="cat">設備施工図</td><td>実作業時間</td><td class="price">2,800<em>円～／時間</em></td></tr>
+          <tr class="hourly"><td class="cat">BIM・Revit</td><td>実作業時間</td><td class="price">2,800<em>円～／時間</em></td></tr>
+        </tbody>
+      </table>
+      <p class="price-bottom">※上記は開始参考価格です。建築施工図は図面寸法・内容・複雑さ・作業量、CADトレースは作業内容と工時、設備施工図およびBIMは実際の作業時間に応じてお見積りいたします。<br>※大規模案件・批量案件・長期ご協業については別途ご相談いたします。※税金の取扱いはお見積り時にご案内いたします。※作図後、社内検査を行ったうえで納品いたします。</p>
     </div>
   </section>
 
@@ -714,11 +695,11 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">設備施工図にも対応していますか？</button>
-          <div class="faq-a">はい、機械設備（空調・換気・衛生配管）の施工図作成に対応しています。元検査課長の20年経験者を中心に、設備専任3名が在籍しています。料金は2,800円～／時間です。なお、電気設備の専門業務は現在お受けしておりません。</div>
+          <div class="faq-a">はい、機械設備（空調・換気・衛生配管）の施工図作成に対応しています。設備図チェック経験20年の元検査課長を中心に対応しています。料金は2,800円～／時間です。なお、電気設備の専門業務は現在お受けしておりません。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">BIM（Revit）のモデリングは可能ですか？</button>
-          <div class="faq-a">はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。意匠図・構造施工図を基にモデルを作成します。BIM専任1名（19年間の建築施工図経験＋7年間のRevit実務経験）が担当し、料金は2,800円～／時間です。</div>
+          <div class="faq-a">はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。意匠図・構造施工図を基にモデルを作成します。19年間の建築施工図経験＋7年間のRevit実務経験を持つ担当が対応し、料金は2,800円～／時間です。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">日本語でのやり取りはできますか？</button>
@@ -739,8 +720,8 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
       {"@type":"Question","name":"建築施工図の外注に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、RC造・S造・SRC造の建築施工図を主力として対応しています。基礎伏図・床伏図・躯体見上図・階段図・平面詳細図・天井伏図・配筋検討図などを作成します。"}},
       {"@type":"Question","name":"施工図作成の料金の目安を教えてください。","acceptedAnswer":{"@type":"Answer","text":"建築施工図はA1が12,000円～、A2が9,000円～、A3が8,000円～（1枚あたり）です。CADトレースは1,500円～／時間、設備施工図とBIM・Revitはそれぞれ2,800円～／時間です。"}},
       {"@type":"Question","name":"PDFや画像からのCADトレースも依頼できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は1,500円～／時間で、実際の作業内容および工時に基づいてお見積りいたします。"}},
-      {"@type":"Question","name":"設備施工図にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、機械設備（空調・換気・衛生配管）の施工図作成に対応しています。設備専任3名が在籍し、料金は2,800円～／時間です。"}},
-      {"@type":"Question","name":"BIM（Revit）のモデリングは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。BIM専任1名が担当し、料金は2,800円～／時間です。"}},
+      {"@type":"Question","name":"設備施工図にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、機械設備（空調・換気・衛生配管）の施工図作成に対応しています。設備図チェック経験20年の元検査課長を中心に対応し、料金は2,800円～／時間です。"}},
+      {"@type":"Question","name":"BIM（Revit）のモデリングは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。19年間の建築施工図経験＋7年間のRevit実務経験を持つ担当が対応し、料金は2,800円～／時間です。"}},
       {"@type":"Question","name":"日本語でのやり取りはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、日本語でのメールによるご連絡・確認に完全対応しています。時差のないメールベースでやり取りを行います。"}},
       {"@type":"Question","name":"初回のテスト作図はできますか？","acceptedAnswer":{"@type":"Answer","text":"初回テスト作図については、お気軽にお問い合わせください。お支払いはSWIFTによる国際銀行送金（日本円）に対応可能です。"}}
     ]

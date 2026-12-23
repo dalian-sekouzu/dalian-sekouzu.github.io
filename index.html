@@ -124,9 +124,6 @@ nav a:hover{color:var(--accent)}
 .eyebrow{font-size:12px;letter-spacing:.24em;color:#7FD4E8;margin-bottom:20px}
 .hero h1{font-size:clamp(32px,4vw,50px);line-height:1.36;letter-spacing:.02em;margin-bottom:18px;font-weight:800}
 .hero-sub{font-size:clamp(17px,2vw,22px);font-weight:700;color:#D9ECF6;margin-bottom:20px}
-.hero-text{max-width:760px;font-size:15px;line-height:2;color:#EDF4F9;margin-bottom:26px}
-.hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.hero-badges span{font-size:11px;color:#D7ECF5;border:1px solid rgba(255,255,255,.28);padding:5px 10px;border-radius:2px}
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-block;padding:14px 28px;border-radius:2px;background:#fff;color:var(--navy);font-weight:800;font-size:14px;transition:.25s}
 .btn:hover{background:#E7F0F6;transform:translateY(-2px)}
@@ -316,7 +313,6 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   body{padding-bottom:52px}
   .related{grid-template-columns:1fr}
   .col-grid{grid-template-columns:1fr}
-  .hero-badges span{font-size:10px}
 }
 @media(max-width:640px){
   .header-inner{padding:12px 16px;flex-direction:column;gap:8px}
@@ -324,6 +320,9 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
   .container,.hero-inner,.stats-inner{width:calc(100% - 32px)}
   .hero{min-height:560px}
   .hero-inner{padding:70px 0}
+  .hero h1{font-size:28px}
+  .hero h1 span{display:inline-block}
+  .hero-sub{font-size:15px;line-height:1.6}
   .hero-side{display:none}
   section{padding:64px 0}
   .stats-inner{grid-template-columns:repeat(2,1fr)}
@@ -379,18 +378,12 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
     <div class="hero-side">ARCHITECTURAL CAD · RC STRUCTURE · BIM</div>
     <div class="hero-inner">
       <p class="eyebrow">DALIAN CAD TEAM · CHINA</p>
-      <h1>建築施工図の作成・代行なら、<br>大連CADチーム</h1>
-      <p class="hero-sub">RC造・S造・SRC造の施工図を中心に、14名体制で作図から社内検査まで一貫して対応します。</p>
-      <p class="hero-text">中国・大連を拠点とする建築施工図チームです。チーム総勢14名、作図担当者は全員10年以上のCAD実務経験者。施工図実務経験21年の責任者が、作図前の内容確認から作図後の社内検査まで一貫して管理します。</p>
+      <h1><span>建築施工図の作成・</span><span>代行なら、</span><br>大連CADチーム</h1>
+      <p class="hero-sub">施工図実務経験21年・図面検査15年の責任者が、作図から社内検査まで一貫して管理します。</p>
       <div class="hero-actions">
         <a href="#contact" class="btn">お見積り・ご相談はこちら</a>
         <a href="#services" class="btn btn-ghost">業務内容を見る</a>
         <a href="#video" class="btn btn-ghost">▶ 会社案内動画（57秒）</a>
-      </div>
-      <div class="hero-badges">
-        <span>✓ 初回テスト作図は1枚無料で対応いたします</span>
-        <span>✓ 日本語メール対応</span>
-        <span>✓ SWIFT日本円送金対応</span>
       </div>
     </div>
   </section>

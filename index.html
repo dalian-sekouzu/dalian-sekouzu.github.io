@@ -231,12 +231,13 @@ section{padding:96px 0}
 .ptable th,.ptable td{padding:13px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:14px;color:#4E5D6B}
 .ptable thead th{background:var(--navy);color:#fff;font-size:13px;font-weight:600;letter-spacing:.04em}
 .ptable tbody tr:last-child td{border-bottom:none}
-.ptable td.cat{font-weight:700;color:var(--navy);white-space:nowrap;width:20%}
+.ptable td.cat{font-weight:700;color:var(--navy);white-space:nowrap;width:18%}
+.ptable td.note{font-size:12px;color:var(--muted)}
 .ptable td.price{text-align:right;white-space:nowrap;font-family:Arial,"Yu Gothic",sans-serif;font-size:18px;font-weight:700;color:var(--navy)}
 .ptable td.price em{font-style:normal;font-size:12px;font-weight:400;color:var(--muted);margin-left:3px}
 .ptable tr.hourly td.price{color:var(--accent)}
 .ptable tr.grp td{background:#EDF3F8;font-size:12px;font-weight:700;color:var(--navy);letter-spacing:.06em;padding:8px 18px}
-@media(max-width:600px){.ptable th,.ptable td{padding:9px 8px;font-size:12px}.ptable td.price{font-size:13px}.ptable td.cat{width:34%;white-space:nowrap}}
+@media(max-width:600px){.ptable th,.ptable td{padding:9px 8px;font-size:12px}.ptable th{white-space:nowrap;font-size:11px}.ptable td.price{font-size:13px}.ptable td.cat{width:28%;white-space:nowrap}.ptable th:last-child,.ptable td.note{display:none}}
 .price-bottom{margin-top:22px;font-size:12px;color:var(--muted);line-height:1.9}
 
 /* examples */
@@ -630,21 +631,20 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         <p>ご依頼内容や図面の難易度に応じて、正式なお見積りをご提示いたします。</p>
       </div>
       <table class="ptable">
-        <thead><tr><th>業務項目</th><th>内容</th><th style="text-align:right">料金</th></tr></thead>
+        <thead><tr><th>種別</th><th>用紙サイズ／内容</th><th style="text-align:right">単価（目安）</th><th>備考</th></tr></thead>
         <tbody>
-          <tr class="grp"><td colspan="3">■ 枚数単価（建築図面）</td></tr>
-          <tr><td class="cat">建築施工図</td><td>A1サイズ</td><td class="price">12,000<em>円～／枚</em></td></tr>
-          <tr><td class="cat">建築施工図</td><td>A2サイズ</td><td class="price">9,000<em>円～／枚</em></td></tr>
-          <tr><td class="cat">建築施工図</td><td>A3サイズ</td><td class="price">8,000<em>円～／枚</em></td></tr>
-          <tr><td class="cat">建築設計図</td><td>A2 詳細図（平面詳細図・矩計図など）</td><td class="price">11,000<em>円～／枚</em></td></tr>
-          <tr><td class="cat">建築設計図</td><td>A2 簡単な間取り図・展開図など</td><td class="price">10,000<em>円～／枚</em></td></tr>
-          <tr class="grp"><td colspan="3">■ 時間単価</td></tr>
-          <tr class="hourly"><td class="cat">CADトレース</td><td>実作業時間</td><td class="price">1,500<em>円～／時間</em></td></tr>
-          <tr class="hourly"><td class="cat">設備施工図</td><td>実作業時間</td><td class="price">2,800<em>円～／時間</em></td></tr>
-          <tr class="hourly"><td class="cat">BIM・Revit</td><td>実作業時間</td><td class="price">2,800<em>円～／時間</em></td></tr>
+          <tr class="grp"><td colspan="4">■ 枚数単価（建築図面）</td></tr>
+          <tr><td class="cat">建築施工図</td><td>A1サイズ</td><td class="price">12,000<em>円～／枚</em></td><td class="note">内容・複雑さにより個別見積</td></tr>
+          <tr><td class="cat">建築施工図</td><td>A2サイズ</td><td class="price">10,000<em>円～／枚</em></td><td class="note">内容・複雑さにより個別見積</td></tr>
+          <tr><td class="cat">建築施工図</td><td>A3サイズ</td><td class="price">8,000<em>円～／枚</em></td><td class="note">内容・複雑さにより個別見積</td></tr>
+          <tr><td class="cat">建築設計図</td><td>詳細図・間取り図・展開図など</td><td class="price">9,000～15,000<em>円／枚</em></td><td class="note">内容・複雑さにより個別見積</td></tr>
+          <tr><td class="cat">CADトレース</td><td>PDF・画像からのCAD化</td><td class="price">6,000<em>円～／枚</em></td><td class="note">図面内容により個別見積</td></tr>
+          <tr class="grp"><td colspan="4">■ 時間単価</td></tr>
+          <tr class="hourly"><td class="cat">設備施工図</td><td>実作業時間（機械設備）</td><td class="price">2,800<em>円～／時間</em></td><td class="note">実作業時間に基づく</td></tr>
+          <tr class="hourly"><td class="cat">BIM・Revit</td><td>実作業時間（Revit）</td><td class="price">2,800<em>円～／時間</em></td><td class="note">実作業時間に基づく</td></tr>
         </tbody>
       </table>
-      <p class="price-bottom">※上記は開始参考価格です。建築施工図は図面寸法・内容・複雑さ・作業量、CADトレースは作業内容と工時、設備施工図およびBIMは実際の作業時間に応じてお見積りいたします。<br>※大規模案件・批量案件・長期ご協業については別途ご相談いたします。※税金の取扱いはお見積り時にご案内いたします。※作図後、社内検査を行ったうえで納品いたします。</p>
+      <p class="price-bottom">※上記は開始参考価格です。図面寸法・内容・複雑さ・作業量に応じて個別にお見積りいたします。<br>※大規模案件・批量案件・長期ご協業については別途ご相談いたします。※税金の取扱いはお見積り時にご案内いたします。※作図後、社内検査を行ったうえで納品いたします。</p>
     </div>
   </section>
 
@@ -725,11 +725,11 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">施工図作成の料金の目安を教えてください。</button>
-          <div class="faq-a">建築施工図はA1が12,000円～、A2が9,000円～、A3が8,000円～（いずれも1枚あたり）です。CADトレースは1,500円～／時間、設備施工図とBIM・Revitはそれぞれ2,800円～／時間です。図面寸法・内容・複雑さ・作業量に応じて個別にお見積りいたします。</div>
+          <div class="faq-a">建築施工図はA1が12,000円～、A2が10,000円～、A3が8,000円～（いずれも1枚あたり）です。建築設計図は9,000～15,000円／枚、CADトレースは6,000円～／枚、設備施工図とBIM・Revitはそれぞれ2,800円～／時間です。図面寸法・内容・複雑さ・作業量に応じて個別にお見積りいたします。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">PDFや画像からのCADトレースも依頼できますか？</button>
-          <div class="faq-a">はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は1,500円～／時間で、実際の作業内容および工時に基づいてお見積りいたします。</div>
+          <div class="faq-a">はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は6,000円～／枚で、図面の内容・複雑さに応じてお見積りいたします。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">設備施工図にも対応していますか？</button>
@@ -756,8 +756,8 @@ footer{background:var(--deep);color:#9FB8CA;text-align:center;padding:24px;font-
     "@type": "FAQPage",
     "mainEntity": [
       {"@type":"Question","name":"建築施工図の外注に対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、RC造・S造・SRC造の建築施工図を主力として対応しています。基礎伏図・床伏図・躯体見上図・階段図・平面詳細図・天井伏図・配筋検討図などを作成します。"}},
-      {"@type":"Question","name":"施工図作成の料金の目安を教えてください。","acceptedAnswer":{"@type":"Answer","text":"建築施工図はA1が12,000円～、A2が9,000円～、A3が8,000円～（1枚あたり）です。CADトレースは1,500円～／時間、設備施工図とBIM・Revitはそれぞれ2,800円～／時間です。"}},
-      {"@type":"Question","name":"PDFや画像からのCADトレースも依頼できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は1,500円～／時間で、実際の作業内容および工時に基づいてお見積りいたします。"}},
+      {"@type":"Question","name":"施工図作成の料金の目安を教えてください。","acceptedAnswer":{"@type":"Answer","text":"建築施工図はA1が12,000円～、A2が10,000円～、A3が8,000円～（1枚あたり）です。建築設計図は9,000～15,000円／枚、CADトレースは6,000円～／枚、設備施工図とBIM・Revitはそれぞれ2,800円～／時間です。"}},
+      {"@type":"Question","name":"PDFや画像からのCADトレースも依頼できますか？","acceptedAnswer":{"@type":"Answer","text":"はい、PDF・画像等からのCADトレース／CAD化に対応しています。料金は6,000円～／枚で、図面の内容・複雑さに応じてお見積りいたします。"}},
       {"@type":"Question","name":"設備施工図にも対応していますか？","acceptedAnswer":{"@type":"Answer","text":"はい、機械設備（空調・換気・衛生配管）の施工図作成に対応しています。設備図チェック経験20年の元検査課長を中心に対応し、料金は2,800円～／時間です。"}},
       {"@type":"Question","name":"BIM（Revit）のモデリングは可能ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、Autodesk Revitを使用した3次元モデリング、干渉チェック、3次元納まりの検討に対応しています。10年間の建築施工図経験＋9年間のRevit実務経験を持つ担当が対応し、料金は2,800円～／時間です。"}},
       {"@type":"Question","name":"日本語でのやり取りはできますか？","acceptedAnswer":{"@type":"Answer","text":"はい、日本語でのメールによるご連絡・確認に完全対応しています。時差のないメールベースでやり取りを行います。"}},
